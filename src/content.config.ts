@@ -44,6 +44,9 @@ export const collections = {
         // - "cover": crop the image to fill the modal frame — use when the
         //   source has wide empty padding around the subject
         imageFit: z.enum(["cover", "contain"]).default("contain"),
+        // Featured projects are listed first; the first project gets the
+        // full-width tile.
+        featured: z.boolean().default(false),
       }),
   }),
   experience: defineCollection({

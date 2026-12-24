@@ -18,7 +18,9 @@ const about = await getEntry("about", "about");
 if (!about) {
   throw new Error("About content not found");
 }
-const projects = await getCollection("projects");
+const projects = (await getCollection("projects")).sort(
+  (a, b) => Number(b.data.featured) - Number(a.data.featured),
+);
 const experience = await getCollection("experience");
 const { Content: Headline } = await render(about);
 const info = about.data;

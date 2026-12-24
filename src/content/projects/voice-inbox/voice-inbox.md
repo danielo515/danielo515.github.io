@@ -2,6 +2,7 @@
 title: Voice Inbox
 description: A durable, AI-driven orchestrator for the voice notes I record on a smart ring
 image: ./workflow-steps.jpg
+featured: true
 technologies:
 - Typescript
 - Effect-ts
